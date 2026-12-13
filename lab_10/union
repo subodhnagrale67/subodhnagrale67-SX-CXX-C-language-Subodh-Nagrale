@@ -10,14 +10,13 @@ int main() {
     union Data d;
 
     d.i = 42;
-    printf("After setting int: %d\n", d.i);
+    printf(" int: %d\n", d.i);
 
     d.f = 3.14f;
-    printf("After setting float: %.2f\n", d.f);
+    printf(" float: %.2f\n", d.f);
 
     d.c = 'Z';
-    printf("After setting char: %c\n", d.c);
-    printf("Size of union: %zu bytes\n", sizeof(d));
+    printf(" char: %c\n", d.c);
 
     return 0;
 }
