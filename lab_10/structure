@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+struct Student {
+    int rollno;
+    float marks;
+    char grade;
+};
+
+int main() {
+    printf("SUBODH NAGRALE\n");
+    struct Student S = {85, 88.5f, 'A'};
+
+    printf("ID: %d\n", S.rollno);
+    printf("Marks: %.1f\n", S.marks);
+    printf("Grade: %c\n", S.grade);
+
+    return 0;
+}
