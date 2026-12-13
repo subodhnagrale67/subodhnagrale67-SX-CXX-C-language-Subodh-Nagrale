@@ -6,7 +6,7 @@ union Data {
     char c;
 };
 
-int main(void) {
+int main() {
     union Data d;
 
     d.i = 42;
